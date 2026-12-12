@@ -1,0 +1,6 @@
+QuantumVault product showcase
+Copyright (c) 2026 Shahiil. All rights reserved in original work owned by Shahiil.
+
+You may view this showcase and link to it. No additional permission is granted to redistribute screenshots, reuse the interface design, sell the materials or submit them as your own work. Rights granted under GitHub’s Terms of Service and applicable law remain unaffected.
+
+This notice covers only original materials owned by Shahiil. Other contributors, reference materials and third-party components retain their own rights. This showcase grants no license to the application source code.
