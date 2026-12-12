@@ -1,0 +1,8 @@
+cryptography==45.0.7
+liboqs-python==0.16.0.2
+pyinstaller==6.22.3
+pytest==8.4.2
+cffi==2.1.1
+pycparser==3.12
+
+defusedxml==0.7.1

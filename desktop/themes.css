@@ -1,0 +1,523 @@
+body {
+  transition:
+    background-color 0.22s,
+    color 0.22s;
+}
+.shielded #stage,
+.locked .shell,
+body:not(.locked) #gate {
+  display: none;
+}
+#links {
+  grid-template-rows: repeat(7, 1fr);
+}
+#links button {
+  height: 53px;
+}
+.topaction {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font: 500 18px Raj;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  color: var(--white);
+  padding: 0 13px;
+  height: 36px;
+  background: var(--panel);
+}
+.topaction:hover,
+.tabs button.on {
+  border-color: var(--purple);
+  color: #bc9fff;
+}
+.topaction.account {
+  max-width: 194px;
+}
+#top .topaction i {
+  color: var(--teal);
+}
+.hero h1 {
+  max-width: 526px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  overflow: hidden;
+}
+#gate {
+  height: 100%;
+  display: grid;
+  place-items: center;
+  position: relative;
+}
+.locked {
+  background: radial-gradient(
+    ellipse at 34% 46%,
+    #172642 0%,
+    #0e1727 38%,
+    #0c1320 80%
+  );
+}
+#gate:before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    linear-gradient(#749cda0d 1px, transparent 1px),
+    linear-gradient(90deg, #749cda0d 1px, transparent 1px);
+  background-size: 38px 38px;
+  mask: radial-gradient(ellipse at 35% 50%, black, transparent 72%);
+}
+.authwrap {
+  display: grid;
+  grid-template-columns: 485px 446px;
+  align-items: center;
+  gap: 90px;
+  animation: arrive 0.3s ease;
+}
+.authart {
+  height: 516px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 36px;
+  --l: 30px;
+}
+.orb {
+  width: 275px;
+  height: 275px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  border: 1px solid #6488bc42;
+  position: relative;
+  background: radial-gradient(#7057ff30, transparent 68%);
+}
+.orb:after,
+.orb:before {
+  content: "";
+  position: absolute;
+  inset: -14px;
+  border-radius: 50%;
+  background: repeating-conic-gradient(
+    #789bcd88 0 0.38deg,
+    transparent 0.38deg 3deg
+  );
+  mask: radial-gradient(closest-side, transparent 97%, black 97%);
+  animation: spin 90s linear infinite;
+}
+.orb:after {
+  inset: 6px;
+  border: 2px solid transparent;
+  border-left-color: #9263dd;
+  border-right-color: #58bdcf;
+  background: none;
+  animation: spin 28s linear infinite reverse;
+}
+.orb svg {
+  max-height: 226px;
+  width: 226px;
+}
+.authart h1 {
+  font-size: 52px;
+  margin: 8px 0;
+  text-transform: none;
+}
+.authart span {
+  color: #9670ee;
+}
+.authart small {
+  color: var(--teal);
+  letter-spacing: 3px;
+  font-size: 14px;
+}
+.authart p {
+  font-size: 19px;
+}
+.access {
+  padding: 28px 34px;
+  background: linear-gradient(150deg, #1a273b, #111b2c);
+  box-shadow: 0 20px 70px #02071450;
+  border-top: 2px solid #8768dc;
+}
+.access h1 {
+  font-size: 31px;
+  margin: 22px 0 5px;
+  text-transform: none;
+}
+.tabs {
+  display: flex;
+  background: #0f192b;
+  padding: 4px;
+  border-radius: 7px;
+}
+.tabs button {
+  flex: 1;
+  padding: 8px 0;
+  border-radius: 5px;
+  color: var(--dim);
+  font-size: 20px;
+}
+.tabs .on {
+  background: #2a2350;
+  box-shadow: inset 0 0 0 1px #7a55d7;
+}
+.access h3 {
+  font-size: 16px;
+  color: #b7c5d9;
+  margin: 16px 0 5px;
+}
+.access input {
+  width: 100%;
+}
+.access .primary {
+  width: 100%;
+  margin: 16px 0;
+  gap: 14px;
+}
+.access small {
+  text-transform: none;
+  font-size: 16px;
+  display: block;
+  text-align: center;
+}
+.autherror {
+  color: #ff97a8;
+  font-weight: 600;
+}
+.autherror:not(:empty) {
+  margin-top: 10px;
+}
+.profile {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 0 24px;
+}
+.identity,
+.setting {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  gap: 18px;
+}
+.setting {
+  justify-content: space-between;
+  border-top: 1px solid var(--line);
+}
+.identity .outline {
+  margin-left: auto;
+}
+.identity i {
+  color: var(--teal);
+}
+.profile .outline,
+.profile .topaction {
+  min-height: 40px;
+  padding: 0 18px;
+  font-size: 18px;
+}
+.profile .switch {
+  width: 96px;
+}
+.profile p {
+  margin-top: 5px;
+  max-width: 442px;
+  overflow-wrap: anywhere;
+}
+.toolgrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 132px 132px auto;
+  gap: 18px;
+  flex: 1;
+}
+.toolgrid .cut {
+  text-align: left;
+  padding: 25px 19px 13px;
+}
+.toolgrid i {
+  float: right;
+  color: var(--accent);
+}
+.toolgrid h3 {
+  margin-bottom: 9px;
+}
+.toolgrid p {
+  line-height: 1.3;
+}
+.results {
+  grid-column: 1/-1;
+  padding: 20px 22px;
+  overflow: auto;
+}
+.results .tag {
+  float: right;
+}
+.results h3:nth-of-type(2) {
+  border-top: 1px solid var(--line);
+  padding-top: 15px;
+  margin-top: 15px;
+}
+.findings {
+  display: flex;
+  gap: 24px;
+}
+.finding {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.finding h3 {
+  color: var(--dim);
+  margin: 0;
+  font-size: 17px;
+}
+.finding h2 {
+  color: var(--teal);
+}
+body.light {
+  color-scheme: light;
+  --bg: #eef3fa;
+  --panel: linear-gradient(120deg, #fff, #f3f7ff);
+  --line: #c2cfe2;
+  --white: #172944;
+  --dim: #526680;
+  --purple: #6441bb;
+  --teal: #066e70;
+  background: radial-gradient(ellipse at 35% 46%, #dce6fa, #f2f6fc);
+  color: var(--white);
+}
+.light h1,
+.light h2,
+.light h3,
+.light .log strong,
+.light #links button,
+.light .keycard h2,
+.light .keycard footer span,
+.light .summary strong,
+.light .arow,
+.light .entry,
+.light .split select,
+.light .arow:hover,
+.light .metrics button h1 {
+  color: #1f3453;
+  text-shadow: none;
+}
+.light #status,
+.light .access,
+.light dialog,
+.light .audit,
+.light .tab.on,
+.light .chips span,
+.light .policies article div,
+.light .policies section,
+.light .path,
+.light .picker button,
+.light .arow:first-child,
+.light #drop,
+.light .algo,
+.light .split > div {
+  background: var(--panel);
+  color: var(--white);
+  box-shadow: 0 5px 22px #4a689411;
+  border-color: #b3c5dc;
+}
+.light .tabs,
+.light .log button:hover,
+.light .arow:hover,
+.light .filehead,
+.light .title,
+.light .retrieve .title,
+.light .entry:hover,
+.light .entry.selected,
+.light #links button:hover {
+  background: #e4edfa;
+  color: #223759;
+}
+.light .tabs .on,
+.light #links .current,
+.light #links .current:hover {
+  background: linear-gradient(105deg, #ded3ff, #eee9ff);
+  color: #462687;
+  box-shadow: inset 0 0 0 1px #996ddb44;
+}
+.light #links .current i,
+.light .topaction:hover,
+.light .outline,
+.light .policies section,
+.light .controls .outline,
+.light .quick .outline,
+.light .log b,
+.light .current i {
+  color: #593bad;
+}
+.light .outline:hover {
+  background-color: #e9e2ff;
+}
+.light input:not([type="checkbox"]),
+.light select,
+.light .search input[type="search"],
+.light .summary option {
+  background-color: #fff;
+  color: #1d3252;
+  border-color: #afc0d6;
+}
+.light .search input[type="search"] {
+  background: transparent;
+}
+.light .hero,
+.light #status .corners,
+.light #top,
+.light .tab,
+.light .log button,
+.light .more,
+.light .filename i,
+.light .keycard,
+.light .close,
+.light .pass button,
+.light .metrics .cut,
+.light .tag,
+.light #filters,
+.light .checklist div {
+  color: var(--dim);
+}
+.light .log button,
+.light .entry,
+.light button.arow span,
+.light button.arow,
+.light .checklist div {
+  border-color: #cdd9e9;
+}
+.light .teal,
+.light .multi,
+.light .checklist .passed,
+.light .passed i,
+.light .passed b,
+.light .algo div,
+.light .split strong,
+.light .chain {
+  color: #006b66 !important;
+}
+.light .chain,
+.light .checklist .passed {
+  background: #d9f4ee;
+  border-color: #7fcac1;
+}
+.light .red,
+.light .failed,
+.light #error,
+.light .autherror {
+  color: #aa213c !important;
+}
+.light .primary,
+.light .avatar,
+.light #busy,
+.light #toast {
+  color: white;
+}
+.light .primary {
+  background: linear-gradient(105deg, #603bc5, #7844e3);
+  box-shadow: 0 3px 14px #6943c63d;
+}
+.light button:hover,
+.light .keycard.chosen {
+  filter: none;
+}
+.light .keycard.chosen {
+  --panel: linear-gradient(130deg, #e7dfff, #f2efff);
+}
+.light .keycard b:not(.active) {
+  color: #504876;
+  background: #e8e2fa;
+}
+.light .orb,
+.light .lattice {
+  filter: contrast(1.15) saturate(1.5);
+}
+.light .lattice polyline {
+  stroke: #5671b2;
+}
+.light .authart span,
+.light #chosen small {
+  color: #6545bf;
+}
+.light .frame {
+  opacity: 0.64;
+}
+.light .dial {
+  color: #ede3ff;
+}
+.light .chips u,
+.light .chips b {
+  background: #243659;
+}
+.light .hero:before,
+.light .hero:after {
+  opacity: 0.5;
+}
+.access .pass {
+  display: flex;
+  position: relative;
+  align-items: center;
+}
+.access .pass input {
+  padding-right: 92px;
+}
+.light nav h3 {
+  color: white;
+  text-shadow: 0 1px 4px #132039;
+}
+.light .frame {
+  opacity: 0.88;
+}
+.light .access small,
+.light .access h3 {
+  color: #415571;
+}
+.light .keycard.chosen {
+  outline: 1px solid #7559cb;
+  outline-offset: -3px;
+}
+.light .access .autherror {
+  color: #9d2343;
+}
+.light .filehead,
+.light .audit > div:first-child {
+  background: #e3edfa;
+  color: #2e425e;
+}
+.light .filepanel:after,
+.light .fileview:after {
+  background: #c4d4eb;
+}
+.light .summary .cut,
+.light .switch,
+.light .audit .arow,
+.light .keycard label {
+  color: #36506c;
+}
+.light .summary > div:before {
+  background: var(--panel);
+}
+.light .authart span {
+  color: #6545bf;
+}
+.light .chips span {
+  border-color: #cdd9eb;
+}
+.light .tag.chunked {
+  color: #2f425e;
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+#updateStatus { font-size: 20px; line-height: 1.4; margin: 16px 0; }
+#updateAction button { width: 100%; height: 46px; }

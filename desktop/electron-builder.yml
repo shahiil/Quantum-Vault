@@ -1,0 +1,51 @@
+appId: local.quantumvault.desktop
+productName: QuantumVault
+directories:
+  output: build/distribution
+files:
+  - main.js
+  - updater.cjs
+  - update-config.json
+  - update-ui.js
+  - preload.js
+  - app.js
+  - viewer.js
+  - viewer.css
+  - profiles.js
+  - effects.js
+  - effects.css
+  - themes.css
+  - index.html
+  - style.css
+  - hub.svg
+  - logo.svg
+  - assets/**
+extraResources:
+  - from: dist/worker
+    to: worker
+  - from: LICENSE.txt
+    to: LICENSE-QuantumVault.txt
+  - from: GUIDE.txt
+    to: GUIDE.txt
+  - from: licenses
+    to: licenses
+win:
+  icon: assets/icon.ico
+  target:
+    - nsis
+electronFuses:
+  runAsNode: false
+  enableNodeOptionsEnvironmentVariable: false
+  enableNodeCliInspectArguments: false
+  enableEmbeddedAsarIntegrityValidation: true
+  onlyLoadAppFromAsar: true
+nsis:
+  license: LICENSE.txt
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  deleteAppDataOnUninstall: false
+  runAfterFinish: false
+  include: launcher.nsh
+  artifactName: QuantumVault-Setup.${ext}
+

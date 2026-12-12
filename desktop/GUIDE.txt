@@ -1,0 +1,25 @@
+QUANTUMVAULT  /  WINDOWS x64  /  PRIVATE PREVIEW
+
+What it does
+Keep encrypted copies of personal documents, project archives and other files on your own PC. Use different keys for separate projects. Check recent activity and look for missing packages without uploading your files.
+
+Try it safely
+1. Close older versions. Sign up locally. The first account on this Windows profile opens any existing QuantumVault vault. Use a unique password of at least 12 characters. There is no online reset.
+2. Under Keys & Access, generate a key with a separate passphrase. Choose Backup key and save the .qvk on a separate drive. Keep the passphrase somewhere safe.
+3. Choose Import file and select a disposable test document. Select your key and choose Encrypt & store. The original stays in place.
+4. In Vault Files, click a filename or eye, choose the recipient key and enter its passphrase to view the file. Close with Escape. To save a copy, choose Retrieve file from the viewer or the three-dot menu and choose a new output folder. Compare the retrieved copy to the original. Retrieved files are ordinary readable files.
+5. Use Vault Tools to encrypt larger files in chunks or let several local keys unlock a copy. Run the self-test with temporary data. The integrity report checks structure. File contents are authenticated on retrieval.
+6. Click the speaker to mute effects. Settings controls motion. Click your username to change the login password or automatic lock setting. Sign out before leaving your PC.
+
+Recovery
+Close the application and back up the entire storage folder shown under Settings, including keys, packages, database and audit log. A .qvk alone cannot recover missing packages. Keep retired keys for older files. The app requests your login password to delete a stored copy. Deletion is permanent.
+
+Limitations
+Unsigned internship preview. Use test files and keep independent backups. Local login controls the app. It cannot block someone who can read or modify your Windows files directly. Names, sizes and activity metadata remain visible locally. The app cannot protect an unlocked PC against malware. No independent security audit or certification has been completed.
+
+
+Viewing files
+Preview is read-only and limited to 32 MiB. It does not write a retrieved copy. PDF pages, images, Unicode text and supported audio and video can be viewed in the application. Office Open XML files show extracted text or cell values, and ZIP files show an entry list. Text previews stop at one million characters. Complex documents, protected PDFs, unsupported codecs and larger files may require retrieval. Close the preview before leaving your screen.
+
+Updates
+Open Check for updates on the login screen or under Settings. Choose Update & restart to install a verified release. You will need to log in again. Private builds use the local release folder on the build PC. Online builds contact the configured release site only when checking or installing.

@@ -1,0 +1,13 @@
+QUANTUMVAULT DESKTOP
+Personal evaluation license, version 0.4.0
+
+Copyright (c) 2026 Shahiil. All rights reserved in Shahiil's original contributions to the desktop interface, visual design, custom artwork, animations, sound design and related code, to the extent owned by Shahiil.
+
+You may install and run an authorized copy of this build on your own Windows devices for personal, noncommercial use and evaluation. You may keep a private backup of the installer.
+
+Except as permitted by applicable law or a separate written license, you may not reproduce, publish, redistribute, sell, sublicense, modify or reuse the covered work, including in a portfolio, another application or a project submission. You may not remove the attribution or present the covered work as your own.
+
+This notice covers only the rights Shahiil holds. The group internship project, other contributors' work, reference material and third-party components remain subject to their respective owners' rights and agreements. Third-party license terms control their components. See the licenses folder and bundled notices. No ownership of your files or keys is claimed.
+
+This evaluation build is provided as is, without warranties to the extent allowed by law. Keep independent backups. Lost keys or passphrases can prevent recovery. Nothing in these terms limits mandatory legal rights.
+
